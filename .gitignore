@@ -1,0 +1,97 @@
+# Build directories
+/build_data/
+/build/
+*/build/
+**/build/
+
+# Large data directories
+/dataconnect/
+node_modules/
+*.db
+*.sqlite
+*.sqlite3
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.gradle/
+local.properties
+
+# Generated files
+bin/
+gen/
+out/
+.gradle/
+build/
+
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+proguard/
+*.keystore
+!debug.keystore
+
+# NDK
+obj/
+.externalNativeBuild/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Kotlin
+*.kt.meta
+
+# Test
+test-results/
+coverage/
+
+# Firebase
+google-services.json
+google-services-debug.json
+
+# Signing
+keystore.properties
+*.jks
+*.p12
+*.p8
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output

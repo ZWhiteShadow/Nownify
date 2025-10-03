@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Nownify</string>
+
+    //Sentence Navigation Icons
+    <string name="previous">Previous</string>
+    <string name="delete">Delete</string>
+    <string name="add_Sentence">Add\nSentence</string>
+    <string name="next">Next</string>
+    <string name="expand_vocab">"Expand Vocab"</string>
+
+    //Changeable Navigation Icons
+
+    //Sentence AutoPlay Speaker
+    <string name="auto_play">Auto Play</string>
+
+    //Vocab Star
+    <string name="save">Save</string>
+    <string name="un_save">Un-Save</string>
+
+    //TTS
+    <string name="englishTTS">English TTS</string>
+    <string name="spanishTTS">Spanish TTS</string>
+</resources>

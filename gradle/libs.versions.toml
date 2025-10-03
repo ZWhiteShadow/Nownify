@@ -1,0 +1,63 @@
+[versions]
+agp = "8.11.1"
+converterGson = "3.0.0"
+kotlin = "2.2.10"
+coreKtx = "1.17.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+lifecycleRuntimeKtx = "2.9.3"
+activityCompose = "1.10.1"
+composeBom = "2025.08.01"
+google-cloud-texttospeech = "2.74.0"
+google-cloud-vision = "3.71.0"
+retrofit = "3.0.0"
+firebaseBom = "34.2.0"
+kotlinxSerialization = "1.9.0"
+kotlinxCoroutines = "1.10.2"
+google-cloud-translate = "2.73.0"
+
+
+[libraries]
+activityCompose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidxCoreKtx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidxFoundation = { module = "androidx.compose.foundation:foundation" }
+converterGson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "converterGson" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidxJunit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidxEspressoCore = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidxLifecycleRuntimeKtx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidxComposeBom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+material3 = { module = "androidx.compose.material3:material3" }
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+ui = { module = "androidx.compose.ui:ui" }
+uiGraphics = { module = "androidx.compose.ui:ui-graphics" }
+uiTooling = { module = "androidx.compose.ui:ui-tooling" }
+uiToolingPreview = { module = "androidx.compose.ui:ui-tooling-preview" }
+androidxUiTestManifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidxUiTestJunit4 = { module = "androidx.compose.ui:ui-test-junit4" }
+
+# Google Cloud services (using newer versions)
+googleCloudVision = { group = "com.google.cloud", name = "google-cloud-vision", version.ref = "google-cloud-vision" }
+googleCloudTranslate = { group = "com.google.cloud", name = "google-cloud-translate", version.ref = "google-cloud-translate" }
+googleCloudTexttospeech = { group = "com.google.cloud", name = "google-cloud-texttospeech", version.ref = "google-cloud-texttospeech" }
+
+# Firebase BOM and services
+firebaseBom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
+firebaseAnalytics = { module = "com.google.firebase:firebase-analytics" }
+firebaseAuth = { module = "com.google.firebase:firebase-auth" }
+firebaseFirestore = { module = "com.google.firebase:firebase-firestore" }
+firebaseStorage = { module = "com.google.firebase:firebase-storage" }
+firebaseMessaging = { module = "com.google.firebase:firebase-messaging" }
+firebaseCrashlytics = { module = "com.google.firebase:firebase-crashlytics" }
+firebaseFunctions = { module = "com.google.firebase:firebase-functions" }
+
+kotlinxSerialization = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+kotlinxCoroutines = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinxCoroutines" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+
